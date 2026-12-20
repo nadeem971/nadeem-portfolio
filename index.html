@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Nadeem, a first-year B.Tech AI and Data Science student at NIT Patna."
+  />
+  <title>Nadeem | AI &amp; Data Science Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Nadeem Home">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span>Nadeem<span class="accent-dot">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero section-observe">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>NIT Patna · B.Tech AI &amp; Data Science</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Nadeem</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            First-year B.Tech student in Artificial Intelligence and Data Science at
+            <strong>NIT Patna</strong>, building a strong foundation in programming,
+            data analysis, and intelligent systems.
+          </p>
+
+          <!-- Place your resume PDF in this folder as "resume.pdf" (or update the href below) -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Resume</span>
+            </a>
+            <a href="resume.pdf" download="Nadeem_Resume.pdf" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-tags" aria-label="Primary areas of interest">
+            <span class="tag-chip">Machine Learning</span>
+            <span class="tag-chip">Generative AI</span>
+            <span class="tag-chip">Data Science</span>
+            <span class="tag-chip">Data Analytics</span>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Student profile overview">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="terminal-filename">nadeem.profile</span>
+            </div>
+
+            <div class="terminal-body">
+              <!-- Save your photo as "nadeem-photo.jpg" in this folder -->
+              <div class="profile-identity">
+                <div class="photo-frame photo-frame-avatar" data-initials="N">
+                  <img
+                    src="nadeem-photo.jpg"
+                    alt="Portrait of Nadeem"
+                    class="profile-photo js-profile-photo"
+                    width="84"
+                    height="84"
+                  />
+                </div>
+                <div class="profile-identity-meta">
+                  <span class="profile-identity-name">Nadeem</span>
+                  <span class="profile-identity-role">B.Tech AI &amp; Data Science · NIT Patna</span>
+                  <span class="profile-identity-club">ML Team · Web &amp; Coding Club</span>
+                </div>
+              </div>
+
+              <div class="profile-row">
+                <span class="profile-key">Institution</span>
+                <span class="profile-val">NIT Patna</span>
+              </div>
+              <div class="profile-row">
+                <span class="profile-key">Program</span>
+                <span class="profile-val">B.Tech — AI &amp; Data Science</span>
+              </div>
+              <div class="profile-row">
+                <span class="profile-key">Year</span>
+                <span class="profile-val">First Year</span>
+              </div>
+              <div class="profile-row">
+                <span class="profile-key">Core Stack</span>
+                <span class="profile-val mono">Python, C++, SQL, DSA</span>
+              </div>
+              <div class="profile-row">
+                <span class="profile-key">Data Tools</span>
+                <span class="profile-val mono">NumPy, Pandas, Matplotlib</span>
+              </div>
+              <div class="profile-row">
+                <span class="profile-key">Interests</span>
+                <span class="profile-val">ML, GenAI, Data Science, Analytics</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section section-observe">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-lead">
+            Focused on mastering computer science fundamentals and applied data science.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <div class="about-intro">
+              <div class="photo-frame photo-frame-portrait" data-initials="N">
+                <img
+                  src="nadeem-photo.jpg"
+                  alt="Nadeem — B.Tech AI and Data Science student at NIT Patna"
+                  class="profile-photo js-profile-photo"
+                  width="112"
+                  height="112"
+                />
+              </div>
+              <div class="about-intro-heading">
+                <h3>Nadeem</h3>
+                <p>B.Tech in AI &amp; Data Science · NIT Patna</p>
+              </div>
+            </div>
+
+            <p>
+              I am <strong>Nadeem</strong>, a first-year undergraduate pursuing a
+              <strong>B.Tech in Artificial Intelligence and Data Science</strong> at
+              <strong>NIT Patna</strong>, and a member of the
+              <strong>Machine Learning Team</strong> of the
+              <strong>Web and Coding Club, NIT Patna</strong>.
+            </p>
+            <p>
+              Currently, I am strengthening my problem-solving and programming fundamentals
+              with <strong>Python</strong>, <strong>C++</strong>, <strong>SQL</strong>, and
+              <strong>Data Structures &amp; Algorithms (DSA)</strong>, alongside working
+              with core Python data libraries including <strong>NumPy</strong>,
+              <strong>Pandas</strong>, and <strong>Matplotlib</strong>.
+            </p>
+            <p>
+              My academic and technical interests center on
+              <strong>Machine Learning</strong>, <strong>Generative AI</strong>,
+              <strong>Data Science</strong>, and <strong>Data Analytics</strong>—turning
+              raw data into meaningful insights and practical solutions.
+            </p>
+            <div class="about-actions">
+              <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+                <span>View Resume</span>
+              </a>
+              <a href="resume.pdf" download="Nadeem_Resume.pdf" class="btn btn-secondary btn-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-highlights">
+            <div class="info-tile card reveal">
+              <div class="tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Education</h3>
+                <p>B.Tech in AI &amp; Data Science · NIT Patna (First Year)</p>
+              </div>
+            </div>
+
+            <div class="info-tile card reveal">
+              <div class="tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Technical Foundations</h3>
+                <p>Python, C++, SQL, NumPy, Pandas, Matplotlib, and DSA</p>
+              </div>
+            </div>
+
+            <div class="info-tile card reveal">
+              <div class="tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93L12 22"></path>
+                  <path d="M12 2a4 4 0 0 0-4 4c0 1.95 1.4 3.58 3.25 3.93"></path>
+                  <path d="M4.5 12.5a4 4 0 0 1 3-6.5"></path>
+                  <path d="M19.5 12.5a4 4 0 0 0-3-6.5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Focus Areas</h3>
+                <p>Machine Learning, Generative AI, Data Science &amp; Data Analytics</p>
+              </div>
+            </div>
+
+            <div class="info-tile card reveal">
+              <div class="tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Club &amp; Community</h3>
+                <p>Member, Machine Learning Team · Web and Coding Club, NIT Patna</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <section id="projects" class="section section-observe">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Portfolio Showcase</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-lead">
+            Selected academic and technical projects across data analytics, C++ applications, and database systems.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Data Analytics</span>
+            </div>
+
+            <h3 class="project-title">IPL Performance Analysis</h3>
+            <p class="project-description">
+              Cricket data analysis using Python and Pandas
+            </p>
+
+            <ul class="project-tags" aria-label="Project tech stack">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>Data Analysis</li>
+            </ul>
+          </article>
+
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="m9 9 3 3-3 3"></path>
+                  <path d="M13 15h4"></path>
+                </svg>
+              </div>
+              <span class="project-badge">C++ Application</span>
+            </div>
+
+            <h3 class="project-title">Hotel Management System</h3>
+            <p class="project-description">
+              C++ based management application
+            </p>
+
+            <ul class="project-tags" aria-label="Project tech stack">
+              <li>C++</li>
+              <li>OOP</li>
+              <li>Management System</li>
+            </ul>
+          </article>
+
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Database Project</span>
+            </div>
+
+            <h3 class="project-title">Institute Management System</h3>
+            <p class="project-description">
+              Programming and database project
+            </p>
+
+            <ul class="project-tags" aria-label="Project tech stack">
+              <li>SQL</li>
+              <li>Database</li>
+              <li>Programming</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Tech Stack Section -->
+    <section id="tech-stack" class="section section-observe">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Capabilities</span>
+          <h2 class="section-title">Tech Stack &amp; Interests</h2>
+          <p class="section-lead">
+            Languages, libraries, and domains I work with and explore.
+          </p>
+        </div>
+
+        <div class="stack-groups">
+          <!-- Group 1: Programming & Core CS -->
+          <div class="stack-group reveal">
+            <h3 class="stack-group-title">Programming &amp; Core Foundations</h3>
+            <div class="stack-grid">
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">Py</div>
+                <div>
+                  <h4>Python</h4>
+                  <p>General programming &amp; data workflows</p>
+                </div>
+              </div>
+
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">C++</div>
+                <div>
+                  <h4>C++</h4>
+                  <p>Core programming &amp; algorithmic problem solving</p>
+                </div>
+              </div>
+
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">SQL</div>
+                <div>
+                  <h4>SQL</h4>
+                  <p>Relational queries &amp; structured data</p>
+                </div>
+              </div>
+
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">DSA</div>
+                <div>
+                  <h4>DSA</h4>
+                  <p>Data Structures &amp; Algorithms</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group 2: Data Libraries -->
+          <div class="stack-group reveal">
+            <h3 class="stack-group-title">Data Science Libraries</h3>
+            <div class="stack-grid">
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">Np</div>
+                <div>
+                  <h4>NumPy</h4>
+                  <p>Numerical arrays &amp; scientific computing</p>
+                </div>
+              </div>
+
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">Pd</div>
+                <div>
+                  <h4>Pandas</h4>
+                  <p>Data manipulation &amp; tabular analysis</p>
+                </div>
+              </div>
+
+              <div class="stack-card card">
+                <div class="stack-icon" aria-hidden="true">Plt</div>
+                <div>
+                  <h4>Matplotlib</h4>
+                  <p>Charts &amp; data visualization</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group 3: Interests -->
+          <div class="stack-group reveal">
+            <h3 class="stack-group-title">Areas of Interest</h3>
+            <div class="interests-grid">
+              <div class="interest-pill card">
+                <span class="interest-dot" aria-hidden="true"></span>
+                <span>Machine Learning</span>
+              </div>
+              <div class="interest-pill card">
+                <span class="interest-dot" aria-hidden="true"></span>
+                <span>Generative AI</span>
+              </div>
+              <div class="interest-pill card">
+                <span class="interest-dot" aria-hidden="true"></span>
+                <span>Data Science</span>
+              </div>
+              <div class="interest-pill card">
+                <span class="interest-dot" aria-hidden="true"></span>
+                <span>Data Analytics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="section section-observe">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Connect</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead">
+            Reach out directly via email or phone to connect or discuss AI and Data Science ideas.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-desc">
+              Use the email or phone link below to open your mail app or device dialer,
+              or compose a message using the form.
+            </p>
+
+            <!--
+              CUSTOMIZATION GUIDE:
+              Replace "your.email@example.com" below (in href, span text, and data-email)
+              with your real email address; script.js reads it automatically.
+            -->
+            <div class="email-box">
+              <span class="email-label">Email Address</span>
+              <a
+                href="mailto:nadeemzgouri@gmail.com"
+                class="contact-email-link"
+                id="directEmailLink"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>nadeemzgouri@gmail.com</span>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                id="copyEmailBtn"
+                data-email="nadeemzgouri@gmail.com"
+              >
+                Copy Email
+              </button>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <!--
+              CUSTOMIZATION GUIDE:
+              Replace "+910000000000" (in href and data-phone, no spaces for the tel: link)
+              and "+91 00000 00000" (display text) with your real phone number.
+              script.js keeps the Call Now and Copy Number buttons synced automatically.
+            -->
+            <div class="phone-box">
+              <span class="phone-label">Contact Number</span>
+              <a
+                href="tel:+918058709984"
+                class="contact-phone-link"
+                id="directPhoneLink"
+                aria-label="Call phone number"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+91 80587 09984</span>
+              </a>
+
+              <div class="contact-box-actions">
+                <a
+                  href="tel:+918058709984"
+                  class="btn btn-primary btn-sm"
+                  id="callNowBtn"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>Call Now</span>
+                </a>
+
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  id="copyPhoneBtn"
+                  data-phone="+918058709984"
+                >
+                  Copy Number
+                </button>
+              </div>
+              <span class="copy-feedback" id="copyPhoneFeedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-meta">
+              <div class="meta-item">
+                <span class="meta-label">Affiliation</span>
+                <span class="meta-value">NIT Patna · B.Tech AI &amp; Data Science</span>
+              </div>
+
+              <!-- Update the href URLs below with your real GitHub, LinkedIn, and Instagram profile links -->
+              <div class="meta-item">
+                <span class="meta-label">Social Profiles</span>
+                <div class="social-links" aria-label="Social Media Profiles">
+                  <a
+                    href="https://github.com/your-username"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    aria-label="GitHub Profile"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+
+                  <a
+                    href="https://www.linkedin.com/in/nadeemz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    aria-label="LinkedIn Profile"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+
+                  <a
+                    href="https://www.instagram.com/nadeemz11.nitian/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    aria-label="Instagram Profile"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>Instagram</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card reveal" id="contactForm" novalidate>
+            <h3>Send an Email</h3>
+
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                placeholder="name@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="emailSubject">Subject</label>
+              <input
+                type="text"
+                id="emailSubject"
+                name="subject"
+                placeholder="What is this regarding?"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="emailMessage">Message</label>
+              <textarea
+                id="emailMessage"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Open in Email Client</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">&gt;_</span>
+          <span>Nadeem<span class="accent-dot">.</span></span>
+        </a>
+        <p>First-year B.Tech AI &amp; Data Science Student · NIT Patna</p>
+      </div>
+
+      <div class="footer-links-row">
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#projects">Projects</a>
+          <a href="#tech-stack">Tech Stack</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Footer Social Links">
+          <a
+            href="https://github.com/your-username"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/your-username/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://www.instagram.com/your-username/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Nadeem. Built with HTML, CSS &amp; Vanilla JavaScript.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
